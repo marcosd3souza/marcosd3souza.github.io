@@ -60,14 +60,8 @@ Work experience
   * Research and development of data-driven software solutions
 
 
-Teaching & Mentoring
+Teaching Experience
 ======
-
-My teaching experience ranges from **algorithms, programming, data structures, and operating systems** to **data science, unsupervised machine learning, and interactive computer graphics**.
-
-I have also taught Data Science and Unsupervised Machine Learning at CESAR School, including topics such as dimensionality reduction, clustering, and deep learning, using project-based learning approaches.
-
-I am also involved in research supervision and mentoring, supporting students working on topics related to deep clustering, generative AI, graph-based learning, and intelligent systems.
 
 * **University of Coimbra**
   * Unsupervised machine learning
@@ -76,20 +70,15 @@ I am also involved in research supervision and mentoring, supporting students wo
   * Vulkan SDK and high-performance rendering
 
 * **CESAR School**
-  * Data Science and Unsupervised Machine Learning
-  * Deep clustering, dimensionality reduction, and project-based learning
+  * Data Science 
+  * Machine Learning
+  * project-based learning
 
 * **UNIT / Unibratec / FATEC**
   * Algorithms and Programming Logic
   * Data Structures
   * Computing and Programming
   * Operating Systems and Infrastructure
-
-* **Research supervision and mentoring**
-  * Deep clustering and graph-based learning
-  * Generative AI
-  * Intelligent systems
-  * Machine learning and computer vision
 
 
 Professional Activities
