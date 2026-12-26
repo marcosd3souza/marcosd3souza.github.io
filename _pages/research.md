@@ -37,7 +37,16 @@ My research follows a **data-driven and interdisciplinary methodology**, combini
 
 The general workflow I use for developing new deep clustering methods starts with the **collection, governance, processing, and curation of multimodal data**, followed by **representation learning** to extract compact and informative features/embeddings. Clustering methods are then applied to discover meaningful structures, which are evaluated through quantitative metrics and statistical analysis. Finally, the resulting clusters are interpreted with **domain experts**, with Large Language, including vision-language, Models potentially supporting interactive analysis and knowledge validation.
 
-![Deep Clustering Methodology](/images/my_methodology.jpeg)
+<figure style="max-width: 860px; margin: 1.5rem auto;">
+  <video controls playsinline preload="metadata" poster="/images/my_methodology.jpeg" style="width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,0.12);">
+    <source src="/assets/video/methodology_overview.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
+  <figcaption style="text-align: center; font-size: 0.9em; opacity: 0.8; margin-top: 0.5rem;">
+    Walkthrough of my Deep Clustering methodology (English narration with subtitles).
+  </figcaption>
+</figure>
+
 
 This methodology is designed to move beyond purely numerical clustering evaluation by connecting **learned representations and discovered structures with domain knowledge and human interpretation**.
 
