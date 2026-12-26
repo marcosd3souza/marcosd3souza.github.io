@@ -1,0 +1,239 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:07.062
+Welcome. In my research, I explore a central question
+in modern artificial intelligence: how can we take
+
+00:00:07.062 --> 00:00:13.119
+massive amounts of complex, unlabeled data and turn
+them into knowledge that people can actually
+
+00:00:13.119 --> 00:00:14.444
+understand and trust?
+
+00:00:15.344 --> 00:00:21.767
+To answer this, I follow an interdisciplinary Deep
+Clustering methodology. Instead of relying on a single
+
+00:00:21.767 --> 00:00:27.578
+algorithm, it connects five structured stages: from
+careful data curation, all the way to human
+
+00:00:27.578 --> 00:00:28.496
+interpretation.
+
+00:00:29.296 --> 00:00:32.032
+Let us walk through each phase step by step.
+
+00:00:34.032 --> 00:00:40.488
+Everything begins with the data itself. In the first
+phase, we collect and curate multimodal data—
+
+00:00:40.788 --> 00:00:47.153
+meaning information that comes in different formats,
+such as satellite imagery from remote sensing
+
+00:00:47.153 --> 00:00:53.908
+platforms like Google Earth Engine, digitized
+paintings and cultural heritage collections from
+Wikimedia
+
+00:00:53.908 --> 00:00:59.364
+or WikiArt, public medical scans like X-rays and MRIs,
+as well as text and metadata.
+
+00:01:00.264 --> 00:01:06.262
+Before training any AI model, these sources pass
+through a disciplined pipeline: collection,
+
+00:01:06.262 --> 00:01:12.912
+governance—covering privacy, open licensing, and
+provenance—standard processing, and careful curation.
+
+00:01:13.412 --> 00:01:17.516
+The goal is simple: build a high-quality, well-
+governed foundation.
+
+00:01:19.516 --> 00:01:26.114
+Raw multimodal data is usually huge and high-
+dimensional, which makes it difficult to analyze
+directly.
+
+00:01:26.114 --> 00:01:29.476
+That brings us to phase two: Representation Learning.
+
+00:01:30.276 --> 00:01:36.851
+Here, we use modern multimodal autoencoders built with
+Transformer architectures and attention
+
+00:01:36.851 --> 00:01:37.620
+mechanisms.
+
+00:01:38.120 --> 00:01:44.844
+You can think of an autoencoder as a smart compressor:
+the encoder takes images, text, or satellite data
+
+00:01:44.844 --> 00:01:50.792
+and distills them into compact, informative summaries
+called latent features, or embeddings.
+
+00:01:51.292 --> 00:01:57.124
+The decoder then checks if those summaries preserve
+enough meaning to reconstruct the original input.
+
+00:01:57.624 --> 00:02:04.757
+By combining multi-scale details and cross-modal
+fusion, we obtain rich, compact representations ready
+
+00:02:04.757 --> 00:02:05.736
+for discovery.
+
+00:02:07.736 --> 00:02:14.338
+Once the data is represented in this compact space, we
+move to phase three: Clustering. Because this is
+
+00:02:14.338 --> 00:02:19.016
+unsupervised learning, the system does not depend on
+pre-labeled answers.
+
+00:02:19.816 --> 00:02:26.944
+Instead, we apply clustering algorithms—such as Self-
+Organized Maps, K-Means, Spectral Clustering,
+
+00:02:26.944 --> 00:02:34.288
+Louvain Modularity, DBSCAN, or hierarchical and
+probabilistic methods—to group similar items together.
+
+00:02:35.088 --> 00:02:41.805
+The output reveals hidden structures, visual maps, and
+natural groupings across the dataset, turning
+
+00:02:41.805 --> 00:02:44.760
+abstract embeddings into organized patterns.
+
+00:02:46.760 --> 00:02:53.148
+Discovering groups is exciting, but in science, we
+need to verify whether those groups are genuinely
+
+00:02:53.148 --> 00:02:59.024
+meaningful and not just random artifacts. In phase
+four, we evaluate our results rigorously.
+
+00:02:59.824 --> 00:03:06.899
+When reference labels are available, we use supervised
+metrics such as Normalized Mutual Information,
+
+00:03:06.899 --> 00:03:09.280
+Adjusted Rand Index, and Accuracy.
+
+00:03:09.780 --> 00:03:15.820
+When working completely without labels, we rely on
+unsupervised metrics like Davies-Bouldin,
+
+00:03:15.820 --> 00:03:18.708
+Calinski-Harabasz, and the Silhouette Score.
+
+00:03:19.408 --> 00:03:26.131
+Finally, to ensure our comparisons between methods are
+scientifically sound, we apply non-parametric
+
+00:03:26.131 --> 00:03:32.248
+statistical tests—specifically the Friedman test
+followed by the Nemenyi post-hoc analysis.
+
+00:03:34.248 --> 00:03:40.917
+Still, strong numbers alone do not guarantee real-
+world usefulness. That is why phase five brings people
+
+00:03:40.917 --> 00:03:45.744
+back into the center of the process, following a
+human-in-the-loop approach.
+
+00:03:46.544 --> 00:03:53.206
+Domain experts—such as medical specialists,
+geographers, or art historians—examine the discovered
+
+00:03:53.206 --> 00:03:57.944
+clusters alongside Large Language Models and vision-
+language models.
+
+00:03:58.444 --> 00:04:04.961
+These AI assistants help summarize patterns, answer
+exploratory questions, and support interactive
+
+00:04:04.961 --> 00:04:05.692
+discussion.
+
+00:04:06.292 --> 00:04:12.582
+Through this collaboration, clusters are validated
+against real domain knowledge, and expert feedback
+
+00:04:12.582 --> 00:04:16.132
+continuously improves the earlier stages of the
+pipeline.
+
+00:04:18.132 --> 00:04:24.360
+To see how all five stages work together in practice,
+let us look at a simple example in forest
+
+00:04:24.360 --> 00:04:25.212
+conservation.
+
+00:04:26.012 --> 00:04:32.684
+First, we curate open-licensed satellite imagery and
+climate metadata, cleaning and aligning the sources.
+
+00:04:33.084 --> 00:04:40.032
+Next, a multimodal autoencoder transforms those raw
+images and environmental readings into compact
+
+00:04:40.032 --> 00:04:40.812
+embeddings.
+
+00:04:41.412 --> 00:04:48.100
+Clustering algorithms then group forest regions by
+vegetation health, and statistical tests confirm that
+
+00:04:48.100 --> 00:04:49.836
+these groupings are robust.
+
+00:04:50.436 --> 00:04:56.782
+Finally, environmental scientists collaborate with
+Large Language Models to inspect one specific
+
+00:04:56.782 --> 00:05:01.740
+group—Cluster C—which shows signs of severe drought
+stress and canopy loss.
+
+00:05:02.440 --> 00:05:08.793
+That shared interpretation leads directly to a clear
+decision: prioritize field inspections and
+
+00:05:08.793 --> 00:05:11.200
+conservation resources in Cluster C.
+
+00:05:13.300 --> 00:05:20.464
+Together, these stages move beyond purely numerical
+evaluation to deliver reliable, interpretable, and
+
+00:05:20.464 --> 00:05:21.868
+actionable insights.
+
+00:05:22.668 --> 00:05:29.139
+Equally important to my work is Open Science: sharing
+public code on GitHub, working with open-source
+
+00:05:29.139 --> 00:05:35.289
+models and freely licensed datasets, and publishing
+early preprints so the broader community can
+
+00:05:35.289 --> 00:05:37.980
+reproduce and build upon these frameworks.
+
+00:05:38.780 --> 00:05:45.240
+Because impactful AI is not just about building more
+powerful models—it is about transforming complex
+
+00:05:45.240 --> 00:05:49.844
+data into trustworthy, human-centered knowledge. Thank
+you for watching.
