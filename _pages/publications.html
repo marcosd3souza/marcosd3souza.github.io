@@ -1,15 +1,62 @@
 ---
 layout: archive
-title: "Publications"
+title: "Relevant Publications"
 permalink: /publications/
 author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+  <div class="wordwrap">You can also find all my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
 {% endif %}
 
-<script src="https://bibbase.org/show?bib=https%3A%2F%2Fbibbase.org%2Fnetwork%2Ffiles%2F838cnmymBAJdYX6vi&noBootstrap=1&jsonp=1"></script>
+<script src="https://bibbase.org/show?bib=https%3A%2F%2Fbibbase.org%2Fnetwork%2Ffiles%2FMd7RRQ89LFkPjTKDP&noBootstrap=1&jsonp=1"></script>
+
+<style>
+  /* Espaçamento e alinhamento base para cada publicação */
+  .bibbase_paper {
+    position: relative;
+    padding-left: 34px; /* Espaço reservado para o ícone à esquerda */
+    margin-bottom: 14px;
+  }
+
+  /* Estilo comum dos ícones */
+  .bibbase_paper::before {
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 1.25em;
+    line-height: 1;
+    width: 24px;
+    text-align: center;
+  }
+
+  /* Ícone para Artigo de Journal (@article) */
+  .bibbase_paper.article::before,
+  .article .bibbase_paper::before {
+    content: "📄"; /* Ou substitua por url('icone-journal.png') */
+  }
+
+  /* Ícone para Conferência (@inproceedings) */
+  .bibbase_paper.inproceedings::before,
+  .inproceedings .bibbase_paper::before {
+    content: "🎤"; /* Ou substitua por url('icone-conferencia.png') */
+  }
+
+  /* Badge do quartil Scopus (campo note do .bib) */
+  .bibbase_note {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 2px 8px;
+    font-size: 0.75em;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #198754;
+    border-radius: 12px;
+    vertical-align: middle;
+    font-style: normal;
+  }
+</style>
+
 
 
 
