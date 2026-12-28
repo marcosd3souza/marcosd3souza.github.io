@@ -12,50 +12,27 @@ author_profile: true
 <script src="https://bibbase.org/show?bib=https%3A%2F%2Fbibbase.org%2Fnetwork%2Ffiles%2FMd7RRQ89LFkPjTKDP&noBootstrap=1&jsonp=1"></script>
 
 <style>
-  /* Espaçamento e alinhamento base para cada publicação */
-  .bibbase_paper {
-    position: relative;
-    padding-left: 34px; /* Espaço reservado para o ícone à esquerda */
-    margin-bottom: 14px;
+  .note.scopus-q1 {
+    color: #14532d; /* Verde escuro */
+    font-weight: bold;
   }
 
-  /* Estilo comum dos ícones */
-  .bibbase_paper::before {
-    position: absolute;
-    left: 0;
-    top: 2px;
-    font-size: 1.25em;
-    line-height: 1;
-    width: 24px;
-    text-align: center;
-  }
-
-  /* Ícone para Artigo de Journal (@article) */
-  .bibbase_paper.article::before,
-  .article .bibbase_paper::before {
-    content: "📄"; /* Ou substitua por url('icone-journal.png') */
-  }
-
-  /* Ícone para Conferência (@inproceedings) */
-  .bibbase_paper.inproceedings::before,
-  .inproceedings .bibbase_paper::before {
-    content: "🎤"; /* Ou substitua por url('icone-conferencia.png') */
-  }
-
-  /* Badge do quartil Scopus (campo note do .bib) */
-  .bibbase_note {
-    display: inline-block;
-    margin-left: 6px;
-    padding: 2px 8px;
-    font-size: 0.75em;
-    font-weight: 600;
-    color: #ffffff;
-    background-color: #198754;
-    border-radius: 12px;
-    vertical-align: middle;
-    font-style: normal;
+  .note.scopus-q2 {
+    color: #22c55e; /* Verde claro */
+    font-weight: normal;
   }
 </style>
+
+<script>
+  const observer = new MutationObserver(() => {
+    document.querySelectorAll(".note").forEach((el) => {
+      if (el.textContent.includes("Q1")) el.classList.add("scopus-q1");
+      else if (el.textContent.includes("Q2")) el.classList.add("scopus-q2");
+    });
+  });
+  observer.observe(document.body, { childList: true, subtree: true });
+</script>
+
 
 
 
