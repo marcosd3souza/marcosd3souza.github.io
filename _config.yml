@@ -27,8 +27,8 @@ author:
   name             : "Marcos Oliveira"
   pronouns         : # example: "she/her"  
   bio              : "Assistant Professor"
-  #location         : "Coimbra, Portugal"
-  employer         : "University of Coimbra (Portugal)"
+  location         : "Coimbra, Portugal"
+  employer         : "University of Coimbra"
   uri              : # URL
   email            : "mdso@dei.uc.pt" 
 
